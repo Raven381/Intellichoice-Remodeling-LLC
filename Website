@@ -1,0 +1,70 @@
+    <!-- Gallery – Your Latest Facebook Photos -->
+    <section id="projects" style="background:#f8fbff;">
+        <h2>Our Recent Work</h2>
+        <div class="gallery" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 22px;">
+            <img src="https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/633137560_1315061430642284_688146247907374253_n.jpg?stp=cp6_dst-jpg_tt6&_nc_cat=106&ccb=1-7&_nc_sid=7b2446&_nc_ohc=mYdhuHADrlAQ7kNvwEuOIRO&_nc_oc=AdpRDSdtCP-EZmPHHRZk_RfBCOceZcf45fTNaZmV3DP508LQCmko_pwdDy6sCh8lSuA&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=PbZ4-gp_Cy3Hv77fab_ltw&_nc_ss=7a30f&oh=00_AfyXZ5WGJFcaiZsBAZGbdndEjXwUt8U4UJsPWs2GZ2WjJw&oe=69CF14A8" 
+                 alt="Intellechoice Remodeling - Custom wooden pavilion and deck" 
+                 style="width:100%; border-radius:12px; box-shadow:0 10px 30px rgba(0,0,0,0.12);">
+            
+            <img src="https://scontent.fjax1-1.fna.fbcdn.net/v/t39.30808-6/48123456789012345678901234567890_1315058697309224_n.jpg" 
+                 alt="Intellechoice Remodeling - Elegant impact doors with pool view" 
+                 style="width:100%; border-radius:12px; box-shadow:0 10px 30px rgba(0,0,0,0.12);">
+            
+            <img src="https://scontent.fjax1-1.fna.fbcdn.net/v/t39.30808-6/48123456789012345678901234567890_1315058683975892_n.jpg" 
+                 alt="Intellechoice Remodeling - Luxury home exterior and porch" 
+                 style="width:100%; border-radius:12px; box-shadow:0 10px 30px rgba(0,0,0,0.12);">
+            
+            <img src="https://scontent.fjax1-1.fna.fbcdn.net/v/t39.30808-6/48123456789012345678901234567890_1315058980642529_n.jpg" 
+                 alt="Intellechoice Remodeling - Beautiful kitchen or interior remodel" 
+                 style="width:100%; border-radius:12px; box-shadow:0 10px 30px rgba(0,0,0,0.12);">
+        </div>
+        <p style="text-align:center; margin-top:35px; font-style:italic; color:#555;">
+            Real projects. Real craftsmanship. Built for Florida living.
+        </p>
+    </section>
+    <!-- Contact Form -->
+    <section id="contact">
+        <h2>Ready to Start Your Project?</h2>
+        <form action="#" method="POST" onsubmit="alert('Thank you! Your consultation request has been received. We\'ll contact you soon.'); return false;">
+            <input type="text" placeholder="Your Full Name" required>
+            <input type="email" placeholder="Email Address" required>
+            <input type="tel" placeholder="Phone Number (e.g. 850-771-5319)" required>
+            <textarea rows="6" placeholder="Describe your project (waterproofing, kitchen remodel, deck, new addition, etc.)"></textarea>
+            <button type="submit">Request Free Consultation</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer style="background:#1e1e1e; color:#ddd; text-align:center; padding:70px 20px 40px;">
+        <p style="font-size:2rem; color:var(--soft-blue); margin-bottom:10px;">Intellechoice Remodeling</p>
+        <p>Serving Bay, Gulf, Walton Counties & Beyond • Florida Panhandle</p>
+        
+        <p style="margin:30px 0; font-size:1.1rem;">
+            <strong>Phone:</strong> <a href="tel:8507715319" style="color:var(--soft-blue);">(850) 771-5319</a><br>
+            <strong>Email:</strong> <a href="mailto:waterproofing.construction@outlook.com" style="color:var(--soft-blue);">waterproofing.construction@outlook.com</a>
+        </p>
+
+        <div style="margin:20px 0;">
+            <a href="#" style="color:var(--soft-blue); margin:0 18px; text-decoration:none;">Home</a>
+            <a href="#services" style="color:var(--soft-blue); margin:0 18px; text-decoration:none;">Services</a>
+            <a href="#projects" style="color:var(--soft-blue); margin:0 18px; text-decoration:none;">Our Work</a>
+            <a href="#contact" style="color:var(--soft-blue); margin:0 18px; text-decoration:none;">Contact</a>
+        </div>
+
+        <div style="font-size:0.92rem; margin-top:45px; border-top:1px solid #444; padding-top:25px;">
+            <p><strong>Privacy Statement</strong><br>
+            We respect your privacy and only use your information to respond to inquiries and provide our services. We never sell or share your data with third parties for marketing.</p>
+            
+            <p style="margin-top:18px;">
+                <label><input type="checkbox" checked> Accept cookies for site functionality and analytics</label><br>
+                <small>You may opt out at any time by contacting us directly.</small>
+            </p>
+            
+            <p style="margin-top:40px; font-size:0.88rem;">
+                &copy; 2026 Intellechoice Remodeling LLC. All Rights Reserved.
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
